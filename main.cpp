@@ -19,16 +19,32 @@ void alternate_sum() {
     (void)acc;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int vivid_boulder();
-extern "C" void quiet_haven();
-extern "C" void vivid_haven();
-extern "C" void verdant_canyon();
+extern "C" void clever_meadow();
+extern "C" void quiet_kite();
 
 int main() {
     count_vowels();
     alternate_sum();
-    quiet_haven();
-    vivid_haven();
-    verdant_canyon();
+    digit_sum();
+    power_of_two();
+    clever_meadow();
+    quiet_kite();
     return vivid_boulder();
 }
